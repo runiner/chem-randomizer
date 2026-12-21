@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pH Randomizer</title>
+<link rel="icon" href="retort.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+<main>
+  <img src="retort.svg" alt="">
+  <h1><span>pH</span> Randomizer</h1>
+  <p>Generate three values within your chosen range.</p>
+  <section>
+    <form>
+      <label>pH value<input name="ph" value="7.000" required inputmode="decimal" pattern="[+\-]?([0-9]+([.,][0-9]{1,3})?|[.,][0-9]{1,3})" title="Enter a number with up to three decimals"></label>
+      <label>Distance (±)<input name="distance" value="0.500" required inputmode="decimal" pattern="([0-9]+([.,][0-9]{1,3})?|[.,][0-9]{1,3})" title="Enter a nonnegative number with up to three decimals"></label>
+      <button><svg viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 14 12h2m-3-3 3 3-3 3M3 18h2q3 0 5-3m4-6q2-3 5-3h2m-3-3 3 3-3 3"/></svg>Generate</button>
+    </form>
+    <h2>Results</h2>
+    <div id="results" aria-live="polite"></div>
+    <p role="status">Tap a value to copy</p>
+  </section>
+</main>
+</html>

@@ -1,0 +1,71 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font: 16px system-ui, sans-serif;
+  color: #162f40;
+  background: radial-gradient(#cfe5df .85px, transparent 1px) center / 20px 20px #effaf6;
+}
+main { width: min(94vw, 504px); text-align: center; padding: 14px 0 }
+img { height: clamp(70px, 18svh, 146px) }
+h1 { margin: 0; font-size: clamp(32px, 8vw, 44px); letter-spacing: -.055em }
+span { color: #6841db }
+p { margin: 6px 0 0; font-size: 14px; color: #506675 }
+section {
+  margin-top: clamp(14px, 4svh, 32px);
+  padding: clamp(16px, 5vw, 32px);
+  background: white;
+  border: 1px solid #d5e6e2;
+  border-radius: 24px;
+  box-shadow: 0 14px 44px #164c4012;
+}
+form, #results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+label, h2 { text-align: left; font-size: 14px; font-weight: 600 }
+input, button { font: inherit; color: inherit; border-radius: 12px }
+input {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  border: 1px solid #bdcecf;
+  padding: 12px;
+  font-size: 20px;
+  font-weight: 500;
+}
+:focus-visible { outline: 3px solid #9777ff; outline-offset: 3px }
+button {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  padding: 15px 0;
+  border: 0;
+  background: #663dd7;
+  color: white;
+  grid-column: 1 / -1;
+}
+button:hover { filter: brightness(.94) }
+button:active { transform: translateY(1px) }
+svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+h2 { margin: 24px 0 12px; border-top: 1px solid #e3ebe9; padding-top: 20px }
+#results { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px }
+#results button {
+  grid-column: auto;
+  flex-direction: column;
+  font: 600 clamp(16px, 4.5vw, 23px) ui-monospace, monospace;
+  background: #edfaf6;
+  color: #086656;
+  overflow-wrap: anywhere;
+}
+#results svg { width: 16px }
+#results .warning { background: #ffeded; color: #b31b30 }
+section p { margin-top: 14px; font-size: 13px }
+@media (max-height: 640px) {
+  section { padding: 14px }
+  h2 { margin: 12px 0 8px; padding-top: 10px }
+  button, input { padding-block: 9px }
+  img { height: 60px }
+}
